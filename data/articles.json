@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:41:22.155649+00:00",
+  "updatedAt": "2026-12-01T01:18:08.229160+00:00",
   "research": [
     {
       "title": "Ultrasound imaging without the gel",
@@ -48,6 +48,17 @@
   ],
   "industry": [
     {
+      "title": "Italian steelmakers extend Christmas halt due to high energy costs, industry group says",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 30 Nov 2026 21:43:32 +0000",
+      "url": "https://www.mining.com/web/italian-steelmakers-extend-christmas-halt-due-to-high-energy-costs-industry-group-says/",
+      "summary": "European gas prices rose last month due to low gas storage levels and disruptions caused by the Iran war.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 10,
+      "seriousnessScore": 60
+    },
+    {
       "title": "Rio Tinto ships first Simandou iron ore cargo to Europe",
       "source": "Mining.com — Iron Ore",
       "date": "Fri, 27 Nov 2026 11:03:00 +0000",
@@ -56,17 +67,6 @@
       "category": "industry",
       "country": "ca",
       "relevanceScore": 5,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Iron ore price gains on expectations of winter restocking at Chinese mills",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 26 Nov 2026 20:41:49 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-gains-on-expectations-of-winter-restocking-at-chinese-mills/",
-      "summary": "Chinese steelmakers stockpile feedstocks in winter in preparation for demand over the Lunar New Year holiday.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 15,
       "seriousnessScore": 60
     },
     {
@@ -134,6 +134,17 @@
       "country": "br",
       "relevanceScore": 10,
       "seriousnessScore": 54
+    },
+    {
+      "title": "Iron ore price gains on expectations of winter restocking at Chinese mills",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 26 Nov 2026 20:41:49 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-gains-on-expectations-of-winter-restocking-at-chinese-mills/",
+      "summary": "Chinese steelmakers stockpile feedstocks in winter in preparation for demand over the Lunar New Year holiday.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 15,
+      "seriousnessScore": 60
     },
     {
       "title": "Planet One leads $933M plan for Senegal iron ore",
