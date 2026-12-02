@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:18:08.229160+00:00",
+  "updatedAt": "2026-12-02T01:27:59.015741+00:00",
   "research": [
     {
       "title": "Ultrasound imaging without the gel",
@@ -48,6 +48,17 @@
   ],
   "industry": [
     {
+      "title": "Vale trims iron ore outlook as copper ambitions grow",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 01 Dec 2026 14:26:50 +0000",
+      "url": "https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/",
+      "summary": "Production to remain steady for the next year as iron ore demand slows and Vale expands its base metals portfolio.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
+    {
       "title": "Italian steelmakers extend Christmas halt due to high energy costs, industry group says",
       "source": "Mining.com — Iron Ore",
       "date": "Mon, 30 Nov 2026 21:43:32 +0000",
@@ -59,15 +70,15 @@
       "seriousnessScore": 60
     },
     {
-      "title": "Rio Tinto ships first Simandou iron ore cargo to Europe",
-      "source": "Mining.com — Iron Ore",
-      "date": "Fri, 27 Nov 2026 11:03:00 +0000",
-      "url": "https://www.mining.com/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/",
-      "summary": "A ship with 79,081 tonnes of iron ore fines left Simandou and will arrive in Dunkirk, France, in early December.",
+      "title": "Blog: Reflections on International Process Safety Day 2026",
+      "source": "World Steel Association",
+      "date": "Wed, 25 Nov 2026 11:59:22 +0000",
+      "url": "https://worldsteel.org/media/blog/2026/reflections-on-international-process-safety-day-2026/",
+      "summary": "<p>The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more.</p>\n<p>The post <a href=\"https://worldsteel.org/media/blog/2026/reflections-on-international-process-safety-day-2026/\">Blog: Reflections on International Process Safety Day 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
       "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 55
     },
     {
       "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
@@ -79,17 +90,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 46
-    },
-    {
-      "title": "October 2026 crude steel production",
-      "source": "World Steel Association",
-      "date": "Tue, 24 Nov 2026 09:02:29 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
-      "summary": "<p>World crude steel production for the 70 countries reporting to worldsteel was 142.4 million tonnes (Mt) in October 2026, a 1.1% decrease compared to October 2025.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/\">October 2026 crude steel production</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 20,
-      "seriousnessScore": 70
     },
     {
       "title": "Why Stainless Steel Surcharges Keep Moving Inside “Fixed-Price” Contracts",
@@ -136,26 +136,26 @@
       "seriousnessScore": 54
     },
     {
-      "title": "Iron ore price gains on expectations of winter restocking at Chinese mills",
+      "title": "Rio Tinto ships first Simandou iron ore cargo to Europe",
       "source": "Mining.com — Iron Ore",
-      "date": "Thu, 26 Nov 2026 20:41:49 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-gains-on-expectations-of-winter-restocking-at-chinese-mills/",
-      "summary": "Chinese steelmakers stockpile feedstocks in winter in preparation for demand over the Lunar New Year holiday.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 15,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Planet One leads $933M plan for Senegal iron ore",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 26 Nov 2026 13:33:06 +0000",
-      "url": "https://www.mining.com/planet-one-leads-933m-plan-for-senegal-iron-ore/",
-      "summary": "Planet One estimates the three deposits hold up to 600 million tonnes of iron ore.",
+      "date": "Fri, 27 Nov 2026 11:03:00 +0000",
+      "url": "https://www.mining.com/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/",
+      "summary": "A ship with 79,081 tonnes of iron ore fines left Simandou and will arrive in Dunkirk, France, in early December.",
       "category": "industry",
       "country": "ca",
       "relevanceScore": 5,
-      "seriousnessScore": 65
+      "seriousnessScore": 60
+    },
+    {
+      "title": "October 2026 crude steel production",
+      "source": "World Steel Association",
+      "date": "Tue, 24 Nov 2026 09:02:29 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
+      "summary": "<p>World crude steel production for the 70 countries reporting to worldsteel was 142.4 million tonnes (Mt) in October 2026, a 1.1% decrease compared to October 2025.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/\">October 2026 crude steel production</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 20,
+      "seriousnessScore": 70
     },
     {
       "title": "World Women in Steel (WWIS)",
@@ -178,17 +178,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 50
-    },
-    {
-      "title": "September 2026 crude steel production",
-      "source": "World Steel Association",
-      "date": "Fri, 23 Oct 2026 06:02:59 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/september-2026-crude-steel-production/",
-      "summary": "<p>World crude steel production for the 70 countries reporting to worldsteel was 142.4 million tonnes (Mt) in September 2026, a 0.2% decrease compared to September 2025.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/september-2026-crude-steel-production/\">September 2026 crude steel production</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 20,
-      "seriousnessScore": 70
     }
   ]
 }
