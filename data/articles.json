@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:35:39.330393+00:00",
+  "updatedAt": "2026-12-04T20:25:43.995411+00:00",
   "research": [
     {
       "title": "Ultrasound imaging without the gel",
@@ -48,6 +48,28 @@
   ],
   "industry": [
     {
+      "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
+      "source": "EU Commission — Economy & Finance",
+      "date": "Fri, 04 Dec 2026 17:16:17 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
+      "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\n \nThis debate comes at the right moment. Our space sector is being reshaped. Fast.\nSpace d...",
+      "category": "industry",
+      "country": "eu",
+      "relevanceScore": 7,
+      "seriousnessScore": 54
+    },
+    {
+      "title": "Speech by Commissioner Lahbib at the Access City Awards",
+      "source": "EU Commission — Economy & Finance",
+      "date": "Fri, 04 Dec 2026 09:50:04 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2700",
+      "summary": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved.\nOn your way in this morning, maybe you used a ramp or took the lift. ...",
+      "category": "industry",
+      "country": "eu",
+      "relevanceScore": 7,
+      "seriousnessScore": 37
+    },
+    {
       "title": "Cleveland-Cliffs CEO hands reins to son",
       "source": "Mining.com — Iron Ore",
       "date": "Thu, 03 Dec 2026 19:16:04 +0000",
@@ -68,17 +90,6 @@
       "country": "ca",
       "relevanceScore": 5,
       "seriousnessScore": 65
-    },
-    {
-      "title": "Speech by Commissioner Lahbib at the UNRWA Advisory Commission",
-      "source": "EU Commission — Economy & Finance",
-      "date": "Thu, 03 Dec 2026 12:10:36 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685",
-      "summary": "European Commission Speech Brussels, 03 Dec 2026 Thank you for two days of honest and constructive discussions. Let me close with five points.\nFirst, more than a year after the so-called ceasefire, Gaza is sti...",
-      "category": "industry",
-      "country": "eu",
-      "relevanceScore": 7,
-      "seriousnessScore": 55
     },
     {
       "title": "2026 Steel Statistical Yearbook published",
