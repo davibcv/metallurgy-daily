@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:28:45.088048+00:00",
+  "updatedAt": "2026-12-04T07:35:39.330393+00:00",
   "research": [
     {
       "title": "Ultrasound imaging without the gel",
@@ -48,15 +48,48 @@
   ],
   "industry": [
     {
-      "title": "Speech by Commissioner Lahbib at the Yemen Humanitarian Senior Officials Meeting",
+      "title": "Cleveland-Cliffs CEO hands reins to son",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 03 Dec 2026 19:16:04 +0000",
+      "url": "https://www.mining.com/cleveland-cliffs-ceo-hands-reins-to-son/",
+      "summary": "Lourenco Goncalves transformed the iron ore pellet supplier into North America’s largest flat-rolled steelmaker.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 15,
+      "seriousnessScore": 55
+    },
+    {
+      "title": "Fortescue’s Super Special Fines iron ore stocks at China ports near eight-year high",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 03 Dec 2026 15:35:14 +0000",
+      "url": "https://www.mining.com/web/fortescues-super-special-fines-iron-ore-stocks-at-china-ports-near-eight-year-high/",
+      "summary": "Inventory at some Chinese ports stood at 16.94 million metric tons as of December 1, the highest since January 2019.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 65
+    },
+    {
+      "title": "Speech by Commissioner Lahbib at the UNRWA Advisory Commission",
       "source": "EU Commission — Economy & Finance",
-      "date": "Wed, 02 Dec 2026 11:10:06 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2666",
-      "summary": "European Commission Speech Brussels, 02 Dec 2026 In just a few months, years of fragile progress have been put at risk. The war is back, needs are rising, and the humanitarian space is under attack.\nDelivering...",
+      "date": "Thu, 03 Dec 2026 12:10:36 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685",
+      "summary": "European Commission Speech Brussels, 03 Dec 2026 Thank you for two days of honest and constructive discussions. Let me close with five points.\nFirst, more than a year after the so-called ceasefire, Gaza is sti...",
       "category": "industry",
       "country": "eu",
       "relevanceScore": 7,
-      "seriousnessScore": 50
+      "seriousnessScore": 55
+    },
+    {
+      "title": "2026 Steel Statistical Yearbook published",
+      "source": "World Steel Association",
+      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
+      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 30,
+      "seriousnessScore": 60
     },
     {
       "title": "Blog: Reflections on International Process Safety Day 2026",
@@ -68,39 +101,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 55
-    },
-    {
-      "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
-      "source": "World Steel Association",
-      "date": "Wed, 25 Nov 2026 07:14:18 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/",
-      "summary": "<p>The Regional Championship of steelChallenge-21 took place online for 24 hours on 17 November 2026, with 1,698 registered participants worldwide — 620 university students, 748 industry professionals, and 330 high school students. Find out who the finalists are via this link.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/\">worldsteel announces steelChallenge-21 World Championship Finalists</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 46
-    },
-    {
-      "title": "Vale trims iron ore outlook as copper ambitions grow",
-      "source": "Mining.com — Iron Ore",
-      "date": "Tue, 01 Dec 2026 14:26:50 +0000",
-      "url": "https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/",
-      "summary": "Production to remain steady for the next year as iron ore demand slows and Vale expands its base metals portfolio.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Italian steelmakers extend Christmas halt due to high energy costs, industry group says",
-      "source": "Mining.com — Iron Ore",
-      "date": "Mon, 30 Nov 2026 21:43:32 +0000",
-      "url": "https://www.mining.com/web/italian-steelmakers-extend-christmas-halt-due-to-high-energy-costs-industry-group-says/",
-      "summary": "European gas prices rose last month due to low gas storage levels and disruptions caused by the Iran war.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 10,
-      "seriousnessScore": 60
     },
     {
       "title": "Why Stainless Steel Surcharges Keep Moving Inside “Fixed-Price” Contracts",
@@ -147,6 +147,28 @@
       "seriousnessScore": 54
     },
     {
+      "title": "Met coal miners plan 50% capacity boost despite green shift: report",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 03 Dec 2026 13:00:00 +0000",
+      "url": "https://www.mining.com/met-coal-miners-plan-50-capacity-boost-despite-green-shift-report/",
+      "summary": "Mongolia’s mining boom offsets a retreat in Australia, while emerging ironmaking technologies threaten long-term demand.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 8,
+      "seriousnessScore": 56
+    },
+    {
+      "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
+      "source": "World Steel Association",
+      "date": "Wed, 25 Nov 2026 07:14:18 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/",
+      "summary": "<p>The Regional Championship of steelChallenge-21 took place online for 24 hours on 17 November 2026, with 1,698 registered participants worldwide — 620 university students, 748 industry professionals, and 330 high school students. Find out who the finalists are via this link.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/\">worldsteel announces steelChallenge-21 World Championship Finalists</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 46
+    },
+    {
       "title": "October 2026 crude steel production",
       "source": "World Steel Association",
       "date": "Tue, 24 Nov 2026 09:02:29 +0000",
@@ -163,17 +185,6 @@
       "date": "Wed, 18 Nov 2026 12:36:26 +0000",
       "url": "https://worldsteel.org/steel-people/world-women-in-steel-wwis/",
       "summary": "<p>The post <a href=\"https://worldsteel.org/steel-people/world-women-in-steel-wwis/\">World Women in Steel (WWIS)</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 50
-    },
-    {
-      "title": "World Women in Steel (WWIS) Fireside Chats",
-      "source": "World Steel Association",
-      "date": "Wed, 18 Nov 2026 12:20:48 +0000",
-      "url": "https://worldsteel.org/steel-people/world-women-in-steel-wwis/world-women-in-steel-wwis-fireside-chats/",
-      "summary": "<p>The post <a href=\"https://worldsteel.org/steel-people/world-women-in-steel-wwis/world-women-in-steel-wwis-fireside-chats/\">World Women in Steel (WWIS) Fireside Chats</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
       "category": "industry",
       "country": "be",
       "relevanceScore": 10,
