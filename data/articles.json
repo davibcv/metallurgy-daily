@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:41:23.897312+00:00",
+  "updatedAt": "2026-12-08T01:27:12.745648+00:00",
   "research": [
     {
       "title": "The same physics that holds matter together could be driving the universe apart",
@@ -59,15 +59,26 @@
   ],
   "industry": [
     {
-      "title": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
+      "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
       "source": "EU Commission — Economy & Finance",
-      "date": "Fri, 04 Dec 2026 17:16:17 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706",
-      "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan,\nMinisters,\nExcellencies,\nLadies and Gentlemen,\n \nThis debate comes at the right moment. Our space sector is being reshaped. Fast.\nSpace d...",
+      "date": "Mon, 07 Dec 2026 15:58:28 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717",
+      "summary": "European Commission Speech Brussels, 07 Dec 2026 I have the honour to speak on behalf of the European Union and its Member States.\nLet me start by thanking the International Committee of the Red Cross and the ...",
       "category": "industry",
       "country": "eu",
       "relevanceScore": 7,
-      "seriousnessScore": 54
+      "seriousnessScore": 50
+    },
+    {
+      "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 07 Dec 2026 15:13:38 +0000",
+      "url": "https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/",
+      "summary": "After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
     },
     {
       "title": "Cleveland-Cliffs CEO hands reins to son",
@@ -79,17 +90,6 @@
       "country": "ca",
       "relevanceScore": 15,
       "seriousnessScore": 55
-    },
-    {
-      "title": "Fortescue’s Super Special Fines iron ore stocks at China ports near eight-year high",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 03 Dec 2026 15:35:14 +0000",
-      "url": "https://www.mining.com/web/fortescues-super-special-fines-iron-ore-stocks-at-china-ports-near-eight-year-high/",
-      "summary": "Inventory at some Chinese ports stood at 16.94 million metric tons as of December 1, the highest since January 2019.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 65
     },
     {
       "title": "2026 Steel Statistical Yearbook published",
@@ -158,15 +158,15 @@
       "seriousnessScore": 54
     },
     {
-      "title": "Met coal miners plan 50% capacity boost despite green shift: report",
+      "title": "Fortescue’s Super Special Fines iron ore stocks at China ports near eight-year high",
       "source": "Mining.com — Iron Ore",
-      "date": "Thu, 03 Dec 2026 13:00:00 +0000",
-      "url": "https://www.mining.com/met-coal-miners-plan-50-capacity-boost-despite-green-shift-report/",
-      "summary": "Mongolia’s mining boom offsets a retreat in Australia, while emerging ironmaking technologies threaten long-term demand.",
+      "date": "Thu, 03 Dec 2026 15:35:14 +0000",
+      "url": "https://www.mining.com/web/fortescues-super-special-fines-iron-ore-stocks-at-china-ports-near-eight-year-high/",
+      "summary": "Inventory at some Chinese ports stood at 16.94 million metric tons as of December 1, the highest since January 2019.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 8,
-      "seriousnessScore": 56
+      "relevanceScore": 5,
+      "seriousnessScore": 65
     },
     {
       "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
