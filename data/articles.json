@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-09T03:21:00.274335+00:00",
+  "updatedAt": "2026-12-09T20:07:04.462480+00:00",
   "research": [
-    {
-      "title": "The same physics that holds matter together could be driving the universe apart",
-      "source": "ScienceDaily — Materials Science",
-      "date": "Sun, 06 Dec 2026 02:34:35 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-      "summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
-      "category": "research",
-      "country": "us",
-      "relevanceScore": 7,
-      "seriousnessScore": 56
-    },
     {
       "title": "Ultrasound imaging without the gel",
       "source": "MIT News — Materials Science",
@@ -48,25 +37,80 @@
   ],
   "industry": [
     {
-      "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists",
+      "title": "Steelmaker SSAB halts Sweden construction work after workers report illness",
       "source": "Mining.com — Iron Ore",
-      "date": "Tue, 08 Dec 2026 19:11:32 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/",
-      "summary": "Supply pressure persisted amid higher iron ore arrivals and elevated port-side stocks, an analyst told Reuters.",
+      "date": "Wed, 09 Dec 2026 15:38:30 +0000",
+      "url": "https://www.mining.com/web/steelmaker-ssab-halts-sweden-construction-work-after-workers-report-illness/",
+      "summary": "It is the third time work at the site has been stopped in 2026, following pauses in April and June.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
+      "relevanceScore": 10,
+      "seriousnessScore": 55
     },
     {
-      "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",
+      "title": "Australia’s M Resources to win bid for country’s Whyalla Steelworks, media report",
       "source": "Mining.com — Iron Ore",
-      "date": "Mon, 07 Dec 2026 15:13:38 +0000",
-      "url": "https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/",
-      "summary": "After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle.",
+      "date": "Wed, 09 Dec 2026 15:31:51 +0000",
+      "url": "https://www.mining.com/web/australias-m-resources-to-win-bid-for-countrys-whyalla-steelworks-media-report/",
+      "summary": "Australia’s second-largest steel mill was placed in administration in 2025 as it looked for a buyer.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 5,
+      "relevanceScore": 30,
+      "seriousnessScore": 56
+    },
+    {
+      "title": "Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain",
+      "source": "EU Commission — Economy & Finance",
+      "date": "Wed, 09 Dec 2026 15:32:42 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791",
+      "summary": "European Commission Speech Brussels, 09 Dec 2026 The humanitarian system is under immense pressure. 300 million people need aid just to survive. That is the equivalent of two out of every three people in the E...",
+      "category": "industry",
+      "country": "eu",
+      "relevanceScore": 7,
+      "seriousnessScore": 55
+    },
+    {
+      "title": "How the EAF Helps Us with Energy Procurement",
+      "source": "voestalpine",
+      "date": "Wed, 09 Dec 2026 09:19:18 +0000",
+      "url": "https://www.voestalpine.com/blog/en/sustainability/greentec-steel/how-the-eaf-helps-us-with-energy-procurement/",
+      "summary": "<p>A secure power supply is a key driver on our path toward a new era of steel production. The Group-wide SYNERGY program is designed to ensure that our EAF in Linz is always supplied with sufficient energy. At the same time, this initiative will help increase overall efficiency in energy procurement.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/sustainability/greentec-steel/how-the-eaf-helps-us-with-energy-procurement/\">How the EAF Helps Us with Energy Procurement</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
+      "category": "industry",
+      "country": "at",
+      "relevanceScore": 34,
+      "seriousnessScore": 55
+    },
+    {
+      "title": "Security That Protects in an Emergency",
+      "source": "voestalpine",
+      "date": "Fri, 13 Nov 2026 07:35:24 +0000",
+      "url": "https://www.voestalpine.com/blog/en/innovation-technology/security-that-protects-in-an-emergency/",
+      "summary": "<p>Modern road safety systems can mitigate the consequences of traffic accidents and protect people and animals. We are actively driving the modernization of safety-critical infrastructure and are among Europe’s leading providers of innovative vehicle restraint systems.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/innovation-technology/security-that-protects-in-an-emergency/\">Security That Protects in an Emergency</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
+      "category": "industry",
+      "country": "at",
+      "relevanceScore": 7,
+      "seriousnessScore": 50
+    },
+    {
+      "title": "Sustainability Indicators Report 2026",
+      "source": "World Steel Association",
+      "date": "Wed, 09 Dec 2026 08:53:26 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/",
+      "summary": "<p>worldsteel has published its Sustainability Indicators Report 2026. Data was collected from 92 steel companies and associations. Check out the global average for 19 indicators.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/\">Sustainability Indicators Report 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 50
+    },
+    {
+      "title": "2026 Steel Statistical Yearbook published",
+      "source": "World Steel Association",
+      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
+      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 30,
       "seriousnessScore": 60
     },
     {
@@ -85,44 +129,11 @@
       "source": "MetalMiner",
       "date": "Wed, 18 Nov 2026 06:00:00 +0000",
       "url": "https://agmetalminer.com/2026/11/18/stainless-steel-price-trend/",
-      "summary": "<img width=\"300\" height=\"169\" src=\"https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-300x169.png\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Stainless bar\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"\" decoding=\"async\" srcset=\"https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-300x169.png 300w, https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-767x432.png 767w, https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-799x450.png 799w, https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" title=\"Why Stainless Steel Surcharges Keep Moving Inside “Fixed-Price” Contracts 3\">MetalMiner approaches stainless steel price trend and shifting surcharge exposures as a quote-structure and risk-management problem, not simply a nickel-price problem. The approach works in four connected layers: That recommendation does not guarantee a market outcome or material availability. It translates the observed market position, quote structure and risk context into a decision framework. The [&#8230;]",
+      "summary": "<img width=\"300\" height=\"169\" src=\"https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-300x169.png\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Stainless bar\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"\" decoding=\"async\" srcset=\"https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-300x169.png 300w, https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-767x432.png 767w, https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar-799x450.png 799w, https://agmetalminer.com/wp-content/uploads/2026/11/Stainless-Bar.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" title=\"Why Stainless Steel Surcharges Keep Moving Inside “Fixed-Price” Contracts 3\">MetalMiner approaches stainless steel price trend and shifting surcharge exposures as a quote-structure and risk-management problem, not simply a nickel-price problem. The approach works in four connected layers: Market Signal’s Signal Layer flags rising material prices and supply-risk conditions. Disruption modeling runs defined supply or policy shocks against a baseline price path to show the [&#8230;]",
       "category": "industry",
       "country": "us",
       "relevanceScore": 16,
-      "seriousnessScore": 64
-    },
-    {
-      "title": "2026 Steel Statistical Yearbook published",
-      "source": "World Steel Association",
-      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
-      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 30,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Blog: Reflections on International Process Safety Day 2026",
-      "source": "World Steel Association",
-      "date": "Wed, 02 Dec 2026 04:59:56 +0000",
-      "url": "https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/",
-      "summary": "<p>The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more.</p>\n<p>The post <a href=\"https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/\">Blog: Reflections on International Process Safety Day 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 55
-    },
-    {
-      "title": "Security That Protects in an Emergency",
-      "source": "voestalpine",
-      "date": "Fri, 13 Nov 2026 07:35:24 +0000",
-      "url": "https://www.voestalpine.com/blog/en/innovation-technology/security-that-protects-in-an-emergency/",
-      "summary": "<p>Modern road safety systems can mitigate the consequences of traffic accidents and protect people and animals. We are actively driving the modernization of safety-critical infrastructure and are among Europe’s leading providers of innovative vehicle restraint systems.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/innovation-technology/security-that-protects-in-an-emergency/\">Security That Protects in an Emergency</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
-      "category": "industry",
-      "country": "at",
-      "relevanceScore": 7,
-      "seriousnessScore": 50
+      "seriousnessScore": 69
     },
     {
       "title": "Keep Britain Working review update: a national growth opportunity, September 2026",
@@ -147,6 +158,39 @@
       "seriousnessScore": 54
     },
     {
+      "title": "Rinehart wins family feud over Australian iron ore mines",
+      "source": "Mining.com — Iron Ore",
+      "date": "Wed, 09 Dec 2026 11:33:00 +0000",
+      "url": "https://www.mining.com/rinehart-wins-family-feud-over-australian-iron-ore-mines/",
+      "summary": "A private arbitration ruling has ended a bitter inheritance dispute, but hundreds of millions in royalties remain at stake.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
+    {
+      "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 08 Dec 2026 19:11:32 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/",
+      "summary": "Supply pressure persisted amid higher iron ore arrivals and elevated port-side stocks, an analyst told Reuters.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
+    {
+      "title": "Blog: Reflections on International Process Safety Day 2026",
+      "source": "World Steel Association",
+      "date": "Wed, 02 Dec 2026 04:59:56 +0000",
+      "url": "https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/",
+      "summary": "<p>The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more.</p>\n<p>The post <a href=\"https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/\">Blog: Reflections on International Process Safety Day 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 55
+    },
+    {
       "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
       "source": "World Steel Association",
       "date": "Wed, 25 Nov 2026 07:14:18 +0000",
@@ -158,6 +202,17 @@
       "seriousnessScore": 46
     },
     {
+      "title": "Price-Lock and Cost Recovery: Timing Under Supply Availability Risks",
+      "source": "MetalMiner",
+      "date": "Wed, 04 Nov 2026 06:00:00 +0000",
+      "url": "https://agmetalminer.com/2026/11/04/supplier-risk-assessment/",
+      "summary": "<img width=\"300\" height=\"177\" src=\"https://agmetalminer.com/wp-content/uploads/2026/04/Money-300x177.png\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Money\" style=\"display: block; margin-bottom: 5px; clear:both;max-width: 100%;\" link_thumbnail=\"\" decoding=\"async\" srcset=\"https://agmetalminer.com/wp-content/uploads/2026/04/Money-300x177.png 300w, https://agmetalminer.com/wp-content/uploads/2026/04/Money-768x454.png 768w, https://agmetalminer.com/wp-content/uploads/2026/04/Money-800x473.png 800w, https://agmetalminer.com/wp-content/uploads/2026/04/Money.png 1000w\" sizes=\"(max-width: 300px) 100vw, 300px\" title=\"Price-Lock and Cost Recovery: Timing Under Supply Availability Risks 5\">MetalMiner brings three distinct capabilities to supplier risk assessment and timing decisions behind a fixed-price commitment: Market Signal provides 30-day, 90-day, and 12-month outlooks. It also runs market-driver and policy-event scenarios that compare a baseline price path with a hypothetical disrupted path. This way, organizations know exactly what an array of different supply chain disruptions [&#8230;]",
+      "category": "industry",
+      "country": "us",
+      "relevanceScore": 7,
+      "seriousnessScore": 59
+    },
+    {
       "title": "October 2026 crude steel production",
       "source": "World Steel Association",
       "date": "Tue, 24 Nov 2026 09:02:29 +0000",
@@ -167,17 +222,6 @@
       "country": "be",
       "relevanceScore": 20,
       "seriousnessScore": 70
-    },
-    {
-      "title": "World Women in Steel (WWIS)",
-      "source": "World Steel Association",
-      "date": "Wed, 18 Nov 2026 12:36:26 +0000",
-      "url": "https://worldsteel.org/steel-people/world-women-in-steel-wwis/",
-      "summary": "<p>The post <a href=\"https://worldsteel.org/steel-people/world-women-in-steel-wwis/\">World Women in Steel (WWIS)</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 50
     }
   ]
 }
