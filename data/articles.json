@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:47:14.332179+00:00",
+  "updatedAt": "2026-12-09T03:21:00.274335+00:00",
   "research": [
     {
       "title": "The same physics that holds matter together could be driving the universe apart",
@@ -21,17 +21,6 @@
       "category": "research",
       "country": "us",
       "relevanceScore": 7,
-      "seriousnessScore": 50
-    },
-    {
-      "title": "Fabric molds could bring material-saving concrete beams within reach",
-      "source": "MIT News — Materials Science",
-      "date": "Fri, 06 Nov 2026 14:35:00 -0500",
-      "url": "https://news.mit.edu/2026/fabric-molds-could-bring-material-saving-concrete-beams-within-reach-1106",
-      "summary": "MIT engineers cast a concrete beam using a sewn fabric mold with one-third the amount of concrete and half as much steel as a conventional beam.",
-      "category": "research",
-      "country": "us",
-      "relevanceScore": 10,
       "seriousnessScore": 50
     },
     {
@@ -59,15 +48,26 @@
   ],
   "industry": [
     {
-      "title": "Statement by Executive Vice-President Virkkunen and Commissioner McGrath ahead of International Anti-Corruption Day",
-      "source": "EU Commission — Economy & Finance",
-      "date": "Tue, 08 Dec 2026 12:39:11 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742",
-      "summary": "European Commission Statement Brussels, 08 Dec 2026 On International Anti-Corruption Day, we reaffirm our commitment to preventing and fighting corruption in all its forms, and to strengthening a culture of integrity, transparency and accountability.",
+      "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 08 Dec 2026 19:11:32 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/",
+      "summary": "Supply pressure persisted amid higher iron ore arrivals and elevated port-side stocks, an analyst told Reuters.",
       "category": "industry",
-      "country": "eu",
-      "relevanceScore": 7,
-      "seriousnessScore": 50
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
+    {
+      "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 07 Dec 2026 15:13:38 +0000",
+      "url": "https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/",
+      "summary": "After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
     },
     {
       "title": "Where Copper, Aluminum, Steel and Stainless Risk Sits Going Into 2027, and How to Prepare",
@@ -90,28 +90,6 @@
       "country": "us",
       "relevanceScore": 16,
       "seriousnessScore": 64
-    },
-    {
-      "title": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",
-      "source": "Mining.com — Iron Ore",
-      "date": "Mon, 07 Dec 2026 15:13:38 +0000",
-      "url": "https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/",
-      "summary": "After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Cleveland-Cliffs CEO hands reins to son",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 03 Dec 2026 19:16:04 +0000",
-      "url": "https://www.mining.com/cleveland-cliffs-ceo-hands-reins-to-son/",
-      "summary": "Lourenco Goncalves transformed the iron ore pellet supplier into North America’s largest flat-rolled steelmaker.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 15,
-      "seriousnessScore": 55
     },
     {
       "title": "2026 Steel Statistical Yearbook published",
