@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:23:58.160610+00:00",
+  "updatedAt": "2026-12-11T08:57:46.506144+00:00",
   "research": [
     {
       "title": "Ultrasound imaging without the gel",
@@ -37,26 +37,37 @@
   ],
   "industry": [
     {
-      "title": "Steelmaker SSAB halts Sweden construction work after workers report illness",
+      "title": "Australia’s M Resources selected as preferred bidder for country’s Whyalla Steelworks",
       "source": "Mining.com — Iron Ore",
-      "date": "Wed, 09 Dec 2026 15:38:30 +0000",
-      "url": "https://www.mining.com/web/steelmaker-ssab-halts-sweden-construction-work-after-workers-report-illness/",
-      "summary": "It is the third time work at the site has been stopped in 2026, following pauses in April and June.",
+      "date": "Thu, 10 Dec 2026 17:58:10 +0000",
+      "url": "https://www.mining.com/web/australias-m-resources-selected-as-preferred-bidder-for-countrys-whyalla-steelworks/",
+      "summary": "Following a A$1.9 billion government bailout, M Resources was named preferred bidder for Whyalla Steelworks and iron ore operations.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 10,
-      "seriousnessScore": 55
+      "relevanceScore": 25,
+      "seriousnessScore": 67
     },
     {
-      "title": "Australia’s M Resources to win bid for country’s Whyalla Steelworks, media report",
+      "title": "Op-Ed: China is iron ore’s elephant, but the little guys matter too",
       "source": "Mining.com — Iron Ore",
-      "date": "Wed, 09 Dec 2026 15:31:51 +0000",
-      "url": "https://www.mining.com/web/australias-m-resources-to-win-bid-for-countrys-whyalla-steelworks-media-report/",
-      "summary": "Australia’s second-largest steel mill was placed in administration in 2025 as it looked for a buyer.",
+      "date": "Thu, 10 Dec 2026 15:57:02 +0000",
+      "url": "https://www.mining.com/web/op-ed-china-is-iron-ores-elephant-but-the-little-guys-matter-too/",
+      "summary": "Outside China, there are some developments worth looking at in the iron ore market.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 30,
-      "seriousnessScore": 56
+      "relevanceScore": 5,
+      "seriousnessScore": 59
+    },
+    {
+      "title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
+      "source": "EU Commission — Economy & Finance",
+      "date": "Thu, 10 Dec 2026 16:49:31 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
+      "summary": "European Commission Speech Riga, 10 Dec 2026 At 4:45 in the morning on 13 January 1991, a voice broke the silence on Latvian Radio. Hours earlier, Soviet troops had stormed the TV tower in Vilnius. Fourtee...",
+      "category": "industry",
+      "country": "eu",
+      "relevanceScore": 7,
+      "seriousnessScore": 50
     },
     {
       "title": "How the EAF Helps Us with Energy Procurement",
@@ -147,26 +158,26 @@
       "seriousnessScore": 54
     },
     {
-      "title": "Rinehart wins family feud over Australian iron ore mines",
+      "title": "Steelmaker SSAB halts Sweden construction work after workers report illness",
       "source": "Mining.com — Iron Ore",
-      "date": "Wed, 09 Dec 2026 11:33:00 +0000",
-      "url": "https://www.mining.com/rinehart-wins-family-feud-over-australian-iron-ore-mines/",
-      "summary": "A private arbitration ruling has ended a bitter inheritance dispute, but hundreds of millions in royalties remain at stake.",
+      "date": "Wed, 09 Dec 2026 15:38:30 +0000",
+      "url": "https://www.mining.com/web/steelmaker-ssab-halts-sweden-construction-work-after-workers-report-illness/",
+      "summary": "It is the third time work at the site has been stopped in 2026, following pauses in April and June.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
+      "relevanceScore": 10,
+      "seriousnessScore": 55
     },
     {
-      "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists",
+      "title": "Australia’s M Resources to win bid for country’s Whyalla Steelworks, media report",
       "source": "Mining.com — Iron Ore",
-      "date": "Tue, 08 Dec 2026 19:11:32 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/",
-      "summary": "Supply pressure persisted amid higher iron ore arrivals and elevated port-side stocks, an analyst told Reuters.",
+      "date": "Wed, 09 Dec 2026 15:31:51 +0000",
+      "url": "https://www.mining.com/web/australias-m-resources-to-win-bid-for-countrys-whyalla-steelworks-media-report/",
+      "summary": "Australia’s second-largest steel mill was placed in administration in 2025 as it looked for a buyer.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
+      "relevanceScore": 30,
+      "seriousnessScore": 56
     },
     {
       "title": "Blog: Reflections on International Process Safety Day 2026",
