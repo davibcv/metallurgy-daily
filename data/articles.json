@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:57:46.506144+00:00",
+  "updatedAt": "2026-12-12T05:18:26.056307+00:00",
   "research": [
     {
       "title": "Ultrasound imaging without the gel",
@@ -57,17 +57,6 @@
       "country": "ca",
       "relevanceScore": 5,
       "seriousnessScore": 59
-    },
-    {
-      "title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
-      "source": "EU Commission — Economy & Finance",
-      "date": "Thu, 10 Dec 2026 16:49:31 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
-      "summary": "European Commission Speech Riga, 10 Dec 2026 At 4:45 in the morning on 13 January 1991, a voice broke the silence on Latvian Radio. Hours earlier, Soviet troops had stormed the TV tower in Vilnius. Fourtee...",
-      "category": "industry",
-      "country": "eu",
-      "relevanceScore": 7,
-      "seriousnessScore": 50
     },
     {
       "title": "How the EAF Helps Us with Energy Procurement",
