@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-15T09:37:51.387934+00:00",
+  "updatedAt": "2026-12-16T05:39:22.294703+00:00",
   "research": [
-    {
-      "title": "Ultrasound imaging without the gel",
-      "source": "MIT News — Materials Science",
-      "date": "Thu, 19 Nov 2026 14:00:00 -0500",
-      "url": "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119",
-      "summary": "A new dry material could replace the traditional goopy gel for wearable ultrasound patches.",
-      "category": "research",
-      "country": "us",
-      "relevanceScore": 7,
-      "seriousnessScore": 50
-    },
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
       "source": "MIT News — Materials Processing",
@@ -37,15 +26,15 @@
   ],
   "industry": [
     {
-      "title": "Joint press statement by President von der Leyen and Prime Minister Takaichi in the margins of the G20",
-      "source": "EU Commission — Economy & Finance",
-      "date": "Mon, 14 Dec 2026 19:24:26 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
-      "summary": "European Commission Read-out Miami, 14 Dec 2026 President of the European Commission Ursula von der Leyen and Prime Minister of Japan Sanae Takaichi reaffirmed the importance of the strategic relationship bet...",
+      "title": "Iron ore glut set to nearly double as Simandou ramps up",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 15 Dec 2026 13:00:00 +0000",
+      "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
+      "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years.",
       "category": "industry",
-      "country": "eu",
-      "relevanceScore": 7,
-      "seriousnessScore": 55
+      "country": "ca",
+      "relevanceScore": 15,
+      "seriousnessScore": 65
     },
     {
       "title": "Australia’s M Resources selected as preferred bidder for country’s Whyalla Steelworks",
@@ -57,17 +46,6 @@
       "country": "ca",
       "relevanceScore": 25,
       "seriousnessScore": 67
-    },
-    {
-      "title": "Op-Ed: China is iron ore’s elephant, but the little guys matter too",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 10 Dec 2026 15:57:02 +0000",
-      "url": "https://www.mining.com/web/op-ed-china-is-iron-ores-elephant-but-the-little-guys-matter-too/",
-      "summary": "Outside China, there are some developments worth looking at in the iron ore market.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 59
     },
     {
       "title": "How the EAF Helps Us with Energy Procurement",
