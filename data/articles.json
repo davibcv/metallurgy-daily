@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:47:49.327690+00:00",
+  "updatedAt": "2026-12-16T23:49:26.680677+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -35,17 +35,6 @@
       "country": "ca",
       "relevanceScore": 15,
       "seriousnessScore": 65
-    },
-    {
-      "title": "Australia’s M Resources selected as preferred bidder for country’s Whyalla Steelworks",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 10 Dec 2026 17:58:10 +0000",
-      "url": "https://www.mining.com/web/australias-m-resources-selected-as-preferred-bidder-for-countrys-whyalla-steelworks/",
-      "summary": "Following a A$1.9 billion government bailout, M Resources was named preferred bidder for Whyalla Steelworks and iron ore operations.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 25,
-      "seriousnessScore": 67
     },
     {
       "title": "How the EAF Helps Us with Energy Procurement",
