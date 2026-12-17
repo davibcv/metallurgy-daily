@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:49:26.680677+00:00",
+  "updatedAt": "2026-12-17T04:55:36.610002+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -25,6 +25,17 @@
     }
   ],
   "industry": [
+    {
+      "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 17 Dec 2026 00:07:35 +0000",
+      "url": "https://www.mining.com/web/fabricated-glencore-emails-were-not-act-of-fraud-iron-ore-executive-says/",
+      "summary": "Sapphire Minmetals Chairman said the emails - which he admitted instructing to be created - had the blessing of LAM Trade Finance Group II.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
     {
       "title": "Iron ore glut set to nearly double as Simandou ramps up",
       "source": "Mining.com — Iron Ore",
