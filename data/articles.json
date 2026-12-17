@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:32:06.835029+00:00",
+  "updatedAt": "2026-12-17T21:51:41.962513+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -26,6 +26,17 @@
   ],
   "industry": [
     {
+      "title": "Thailand approves 50% export duty on some scrap metal",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 17 Dec 2026 15:14:47 +0000",
+      "url": "https://www.mining.com/web/thailand-approves-50-export-duty-on-some-scrap-metal/",
+      "summary": "The duty will be in effect for a period of one year from when it is formally announced, aiming to support local industries.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
+    {
       "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
       "source": "Mining.com — Iron Ore",
       "date": "Thu, 17 Dec 2026 00:07:35 +0000",
@@ -35,17 +46,6 @@
       "country": "ca",
       "relevanceScore": 5,
       "seriousnessScore": 60
-    },
-    {
-      "title": "Iron ore glut set to nearly double as Simandou ramps up",
-      "source": "Mining.com — Iron Ore",
-      "date": "Tue, 15 Dec 2026 13:00:00 +0000",
-      "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
-      "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 15,
-      "seriousnessScore": 65
     },
     {
       "title": "How the EAF Helps Us with Energy Procurement",
@@ -134,6 +134,17 @@
       "country": "br",
       "relevanceScore": 10,
       "seriousnessScore": 54
+    },
+    {
+      "title": "Iron ore glut set to nearly double as Simandou ramps up",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 15 Dec 2026 13:00:00 +0000",
+      "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
+      "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 15,
+      "seriousnessScore": 65
     },
     {
       "title": "Blog: Reflections on International Process Safety Day 2026",
