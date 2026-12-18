@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:17:06.662039+00:00",
+  "updatedAt": "2026-12-18T12:07:14.802743+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -26,6 +26,39 @@
   ],
   "industry": [
     {
+      "title": "greentec steel: On the Path to a New Era",
+      "source": "voestalpine",
+      "date": "Fri, 18 Dec 2026 07:32:11 +0000",
+      "url": "https://www.voestalpine.com/blog/en/sustainability/greentec-steel/greentec-steel-on-the-path-to-a-new-era/",
+      "summary": "<p>Through greentec steel, voestalpine is sustainably transforming the course of steel production. With the commissioning of electric arc furnaces in 2027, a new era will begin in Linz and Donawitz. A look inside the Donawitz plant.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/sustainability/greentec-steel/greentec-steel-on-the-path-to-a-new-era/\">greentec steel: On the Path to a New Era</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
+      "category": "industry",
+      "country": "at",
+      "relevanceScore": 27,
+      "seriousnessScore": 65
+    },
+    {
+      "title": "How the EAF Helps Us with Energy Procurement",
+      "source": "voestalpine",
+      "date": "Wed, 09 Dec 2026 09:19:18 +0000",
+      "url": "https://www.voestalpine.com/blog/en/sustainability/greentec-steel/how-the-eaf-helps-us-with-energy-procurement/",
+      "summary": "<p>A secure power supply is a key driver on our path toward a new era of steel production. The Group-wide SYNERGY program is designed to ensure that our EAF in Linz is always supplied with sufficient energy. At the same time, this initiative will help increase overall efficiency in energy procurement.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/sustainability/greentec-steel/how-the-eaf-helps-us-with-energy-procurement/\">How the EAF Helps Us with Energy Procurement</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
+      "category": "industry",
+      "country": "at",
+      "relevanceScore": 34,
+      "seriousnessScore": 55
+    },
+    {
+      "title": "Commission updates EU steel tariff quota distribution",
+      "source": "EU Commission — Economy & Finance",
+      "date": "Thu, 17 Dec 2026 23:00:00 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "summary": "European Commission Press release Brussels, 18 Dec 2026 The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.",
+      "category": "industry",
+      "country": "eu",
+      "relevanceScore": 10,
+      "seriousnessScore": 56
+    },
+    {
       "title": "Thailand approves 50% export duty on some scrap metal",
       "source": "Mining.com — Iron Ore",
       "date": "Thu, 17 Dec 2026 15:14:47 +0000",
@@ -46,28 +79,6 @@
       "country": "ca",
       "relevanceScore": 5,
       "seriousnessScore": 60
-    },
-    {
-      "title": "How the EAF Helps Us with Energy Procurement",
-      "source": "voestalpine",
-      "date": "Wed, 09 Dec 2026 09:19:18 +0000",
-      "url": "https://www.voestalpine.com/blog/en/sustainability/greentec-steel/how-the-eaf-helps-us-with-energy-procurement/",
-      "summary": "<p>A secure power supply is a key driver on our path toward a new era of steel production. The Group-wide SYNERGY program is designed to ensure that our EAF in Linz is always supplied with sufficient energy. At the same time, this initiative will help increase overall efficiency in energy procurement.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/sustainability/greentec-steel/how-the-eaf-helps-us-with-energy-procurement/\">How the EAF Helps Us with Energy Procurement</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
-      "category": "industry",
-      "country": "at",
-      "relevanceScore": 34,
-      "seriousnessScore": 55
-    },
-    {
-      "title": "Security That Protects in an Emergency",
-      "source": "voestalpine",
-      "date": "Fri, 13 Nov 2026 07:35:24 +0000",
-      "url": "https://www.voestalpine.com/blog/en/innovation-technology/security-that-protects-in-an-emergency/",
-      "summary": "<p>Modern road safety systems can mitigate the consequences of traffic accidents and protect people and animals. We are actively driving the modernization of safety-critical infrastructure and are among Europe’s leading providers of innovative vehicle restraint systems.</p>\n<p>Der Beitrag <a href=\"https://www.voestalpine.com/blog/en/innovation-technology/security-that-protects-in-an-emergency/\">Security That Protects in an Emergency</a> erschien zuerst auf <a href=\"https://www.voestalpine.com/blog/en/\">voestalpine Corporate Blog</a>.</p>",
-      "category": "industry",
-      "country": "at",
-      "relevanceScore": 7,
-      "seriousnessScore": 50
     },
     {
       "title": "Sustainability Indicators Report 2026",
