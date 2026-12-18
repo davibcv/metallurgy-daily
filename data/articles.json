@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:07:14.802743+00:00",
+  "updatedAt": "2026-12-18T21:40:33.239898+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -25,6 +25,28 @@
     }
   ],
   "industry": [
+    {
+      "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
+      "source": "Mining.com — Iron Ore",
+      "date": "Fri, 18 Dec 2026 16:26:19 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/",
+      "summary": "Hopes of restocking by Chinese steelmakers for Lunar New Year operations in February prevented a deeper price slump.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 15,
+      "seriousnessScore": 60
+    },
+    {
+      "title": "Thailand approves 50% export duty on some scrap metal",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 17 Dec 2026 15:14:47 +0000",
+      "url": "https://www.mining.com/web/thailand-approves-50-export-duty-on-some-scrap-metal/",
+      "summary": "The duty will be in effect for a period of one year from when it is formally announced, aiming to support local industries.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
+    },
     {
       "title": "greentec steel: On the Path to a New Era",
       "source": "voestalpine",
@@ -57,28 +79,6 @@
       "country": "eu",
       "relevanceScore": 10,
       "seriousnessScore": 56
-    },
-    {
-      "title": "Thailand approves 50% export duty on some scrap metal",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 17 Dec 2026 15:14:47 +0000",
-      "url": "https://www.mining.com/web/thailand-approves-50-export-duty-on-some-scrap-metal/",
-      "summary": "The duty will be in effect for a period of one year from when it is formally announced, aiming to support local industries.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 17 Dec 2026 00:07:35 +0000",
-      "url": "https://www.mining.com/web/fabricated-glencore-emails-were-not-act-of-fraud-iron-ore-executive-says/",
-      "summary": "Sapphire Minmetals Chairman said the emails - which he admitted instructing to be created - had the blessing of LAM Trade Finance Group II.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
     },
     {
       "title": "Sustainability Indicators Report 2026",
@@ -147,15 +147,15 @@
       "seriousnessScore": 54
     },
     {
-      "title": "Iron ore glut set to nearly double as Simandou ramps up",
+      "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
       "source": "Mining.com — Iron Ore",
-      "date": "Tue, 15 Dec 2026 13:00:00 +0000",
-      "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
-      "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years.",
+      "date": "Thu, 17 Dec 2026 00:07:35 +0000",
+      "url": "https://www.mining.com/web/fabricated-glencore-emails-were-not-act-of-fraud-iron-ore-executive-says/",
+      "summary": "Sapphire Minmetals Chairman said the emails - which he admitted instructing to be created - had the blessing of LAM Trade Finance Group II.",
       "category": "industry",
       "country": "ca",
-      "relevanceScore": 15,
-      "seriousnessScore": 65
+      "relevanceScore": 5,
+      "seriousnessScore": 60
     },
     {
       "title": "Blog: Reflections on International Process Safety Day 2026",
