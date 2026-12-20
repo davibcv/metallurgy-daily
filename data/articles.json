@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:56:21.551739+00:00",
+  "updatedAt": "2026-12-20T11:44:30.855008+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -25,6 +25,17 @@
     }
   ],
   "industry": [
+    {
+      "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+      "source": "EU Commission — Economy & Finance",
+      "date": "Sun, 20 Dec 2026 09:51:15 GMT",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+      "summary": "European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step.\nThe acts of terrorism committed by those convicted were abhor...",
+      "category": "industry",
+      "country": "eu",
+      "relevanceScore": 7,
+      "seriousnessScore": 50
+    },
     {
       "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
       "source": "Mining.com — Iron Ore",
