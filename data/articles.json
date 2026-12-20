@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:57:12.909038+00:00",
+  "updatedAt": "2026-12-20T21:11:26.824344+00:00",
   "research": [
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
@@ -37,6 +37,17 @@
       "seriousnessScore": 50
     },
     {
+      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "source": "Mining.com — Iron Ore",
+      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "url": "https://www.mining.com/web/canada-slaps-tariff-on-some-imports-containing-russian-steel-aluminum/",
+      "summary": "The tariff is based on where the materials were smelted and cast, rather than where the final good is exported from.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 10,
+      "seriousnessScore": 71
+    },
+    {
       "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
       "source": "Mining.com — Iron Ore",
       "date": "Fri, 18 Dec 2026 16:26:19 +0000",
@@ -45,17 +56,6 @@
       "category": "industry",
       "country": "ca",
       "relevanceScore": 15,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Thailand approves 50% export duty on some scrap metal",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 17 Dec 2026 15:14:47 +0000",
-      "url": "https://www.mining.com/web/thailand-approves-50-export-duty-on-some-scrap-metal/",
-      "summary": "The duty will be in effect for a period of one year from when it is formally announced, aiming to support local industries.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
       "seriousnessScore": 60
     },
     {
@@ -145,6 +145,17 @@
       "country": "br",
       "relevanceScore": 10,
       "seriousnessScore": 54
+    },
+    {
+      "title": "Thailand approves 50% export duty on some scrap metal",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 17 Dec 2026 15:14:47 +0000",
+      "url": "https://www.mining.com/web/thailand-approves-50-export-duty-on-some-scrap-metal/",
+      "summary": "The duty will be in effect for a period of one year from when it is formally announced, aiming to support local industries.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 60
     },
     {
       "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
