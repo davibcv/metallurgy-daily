@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T04:23:20.420948+00:00",
+  "updatedAt": "2026-12-21T14:28:37.440457+00:00",
   "research": [
+    {
+      "title": "Study opens a route toward more sustainable ammonia production",
+      "source": "MIT News — Materials Science",
+      "date": "Mon, 21 Dec 2026 05:00:00 -0500",
+      "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "summary": "Nitrogen-molecule-busting lithium electrolytes could help produce ammonia in electricity-driven reactors, without the extreme heat and pressure needed today.",
+      "category": "research",
+      "country": "us",
+      "relevanceScore": 7,
+      "seriousnessScore": 60
+    },
     {
       "title": "Steel developed at MIT is key to Formula One, Baja 1000, and MIT Motorsports",
       "source": "MIT News — Materials Processing",
@@ -26,7 +37,29 @@
   ],
   "industry": [
     {
-      "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+      "title": "worldsteel releases indirect trade in steel data 2015 – 2025",
+      "source": "World Steel Association",
+      "date": "Mon, 21 Dec 2026 07:53:20 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-releases-indirect-trade-in-steel-data-2015-2025/",
+      "summary": "<p>From 2015 to 2025, indirect exports of steel for the 74 countries analysed increased by 35% from 322 Mt in 2015 to 436 Mt in 2025. Our newly released report provides country-level details and is available for purchase through our bookshop.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/worldsteel-releases-indirect-trade-in-steel-data-2015-2025/\">worldsteel releases indirect trade in steel data 2015 &#8211; 2025</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 70
+    },
+    {
+      "title": "Sustainability Indicators Report 2026",
+      "source": "World Steel Association",
+      "date": "Wed, 09 Dec 2026 08:53:26 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/",
+      "summary": "<p>worldsteel has published its Sustainability Indicators Report 2026. Data was collected from 92 steel companies and associations. Check out the global average for 19 indicators.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/\">Sustainability Indicators Report 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 50
+    },
+    {
+      "title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
       "source": "EU Commission — Economy & Finance",
       "date": "Sun, 20 Dec 2026 09:51:15 GMT",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
@@ -81,28 +114,6 @@
       "seriousnessScore": 55
     },
     {
-      "title": "Sustainability Indicators Report 2026",
-      "source": "World Steel Association",
-      "date": "Wed, 09 Dec 2026 08:53:26 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/",
-      "summary": "<p>worldsteel has published its Sustainability Indicators Report 2026. Data was collected from 92 steel companies and associations. Check out the global average for 19 indicators.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/\">Sustainability Indicators Report 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 50
-    },
-    {
-      "title": "2026 Steel Statistical Yearbook published",
-      "source": "World Steel Association",
-      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
-      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 30,
-      "seriousnessScore": 60
-    },
-    {
       "title": "Where Copper, Aluminum, Steel and Stainless Risk Sits Going Into 2027, and How to Prepare",
       "source": "MetalMiner",
       "date": "Tue, 08 Dec 2026 06:00:00 +0000",
@@ -147,6 +158,28 @@
       "seriousnessScore": 54
     },
     {
+      "title": "2026 Steel Statistical Yearbook published",
+      "source": "World Steel Association",
+      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
+      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 30,
+      "seriousnessScore": 60
+    },
+    {
+      "title": "Blog: Reflections on International Process Safety Day 2026",
+      "source": "World Steel Association",
+      "date": "Wed, 02 Dec 2026 04:59:56 +0000",
+      "url": "https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/",
+      "summary": "<p>The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more.</p>\n<p>The post <a href=\"https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/\">Blog: Reflections on International Process Safety Day 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 55
+    },
+    {
       "title": "Thailand approves 50% export duty on some scrap metal",
       "source": "Mining.com — Iron Ore",
       "date": "Thu, 17 Dec 2026 15:14:47 +0000",
@@ -169,17 +202,6 @@
       "seriousnessScore": 60
     },
     {
-      "title": "Blog: Reflections on International Process Safety Day 2026",
-      "source": "World Steel Association",
-      "date": "Wed, 02 Dec 2026 04:59:56 +0000",
-      "url": "https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/",
-      "summary": "<p>The steel industry reflects on progress and reinforces its commitment to safety and health using proactive approaches. Read more.</p>\n<p>The post <a href=\"https://worldsteel.org/media/blog/2025/reflections-on-international-process-safety-day-2026/\">Blog: Reflections on International Process Safety Day 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 55
-    },
-    {
       "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
       "source": "World Steel Association",
       "date": "Wed, 25 Nov 2026 07:14:18 +0000",
@@ -189,17 +211,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 46
-    },
-    {
-      "title": "October 2026 crude steel production",
-      "source": "World Steel Association",
-      "date": "Tue, 24 Nov 2026 09:02:29 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
-      "summary": "<p>World crude steel production for the 70 countries reporting to worldsteel was 142.4 million tonnes (Mt) in October 2026, a 1.1% decrease compared to October 2025.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/\">October 2026 crude steel production</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 20,
-      "seriousnessScore": 70
     }
   ]
 }
