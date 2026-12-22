@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T00:09:00.964991+00:00",
+  "updatedAt": "2026-12-22T13:37:34.053336+00:00",
   "research": [
+    {
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "source": "MIT News — Materials Science",
+      "date": "Tue, 22 Dec 2026 05:00:00 -0500",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "category": "research",
+      "country": "us",
+      "relevanceScore": 7,
+      "seriousnessScore": 55
+    },
     {
       "title": "Study opens a route toward more sustainable ammonia production",
       "source": "MIT News — Materials Science",
@@ -37,6 +48,28 @@
   ],
   "industry": [
     {
+      "title": "November 2026 crude steel production",
+      "source": "World Steel Association",
+      "date": "Tue, 22 Dec 2026 08:27:35 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/",
+      "summary": "<p>World crude steel production for the 70 countries reporting to worldsteel was 137.6 million tonnes (Mt) in November 2026, a 2.4% decrease compared to November 2025.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/\">November 2026 crude steel production</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 20,
+      "seriousnessScore": 70
+    },
+    {
+      "title": "worldsteel releases indirect trade in steel data 2015 – 2025",
+      "source": "World Steel Association",
+      "date": "Mon, 21 Dec 2026 07:53:20 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-releases-indirect-trade-in-steel-data-2015-2025/",
+      "summary": "<p>From 2015 to 2025, indirect exports of steel for the 74 countries analysed increased by 35% from 322 Mt in 2015 to 436 Mt in 2025. Our newly released report provides country-level details and is available for purchase through our bookshop.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/worldsteel-releases-indirect-trade-in-steel-data-2015-2025/\">worldsteel releases indirect trade in steel data 2015 &#8211; 2025</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 70
+    },
+    {
       "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
       "source": "Mining.com — Iron Ore",
       "date": "Mon, 21 Dec 2026 15:09:20 +0000",
@@ -57,28 +90,6 @@
       "country": "ca",
       "relevanceScore": 5,
       "seriousnessScore": 76
-    },
-    {
-      "title": "worldsteel releases indirect trade in steel data 2015 – 2025",
-      "source": "World Steel Association",
-      "date": "Mon, 21 Dec 2026 07:53:20 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-releases-indirect-trade-in-steel-data-2015-2025/",
-      "summary": "<p>From 2015 to 2025, indirect exports of steel for the 74 countries analysed increased by 35% from 322 Mt in 2015 to 436 Mt in 2025. Our newly released report provides country-level details and is available for purchase through our bookshop.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/worldsteel-releases-indirect-trade-in-steel-data-2015-2025/\">worldsteel releases indirect trade in steel data 2015 &#8211; 2025</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 70
-    },
-    {
-      "title": "Sustainability Indicators Report 2026",
-      "source": "World Steel Association",
-      "date": "Wed, 09 Dec 2026 08:53:26 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/",
-      "summary": "<p>worldsteel has published its Sustainability Indicators Report 2026. Data was collected from 92 steel companies and associations. Check out the global average for 19 indicators.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/\">Sustainability Indicators Report 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 50
     },
     {
       "title": "greentec steel: On the Path to a New Era",
@@ -147,6 +158,28 @@
       "seriousnessScore": 54
     },
     {
+      "title": "Sustainability Indicators Report 2026",
+      "source": "World Steel Association",
+      "date": "Wed, 09 Dec 2026 08:53:26 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/",
+      "summary": "<p>worldsteel has published its Sustainability Indicators Report 2026. Data was collected from 92 steel companies and associations. Check out the global average for 19 indicators.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/\">Sustainability Indicators Report 2026</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 10,
+      "seriousnessScore": 50
+    },
+    {
+      "title": "2026 Steel Statistical Yearbook published",
+      "source": "World Steel Association",
+      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
+      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
+      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
+      "category": "industry",
+      "country": "be",
+      "relevanceScore": 30,
+      "seriousnessScore": 60
+    },
+    {
       "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
       "source": "Mining.com — Iron Ore",
       "date": "Fri, 18 Dec 2026 19:00:00 +0000",
@@ -169,17 +202,6 @@
       "seriousnessScore": 60
     },
     {
-      "title": "2026 Steel Statistical Yearbook published",
-      "source": "World Steel Association",
-      "date": "Thu, 03 Dec 2026 07:53:48 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/",
-      "summary": "<p>The Steel Statistical Yearbook 2026 provides a comprehensive overview of global steel statistics from 2016 to 2025, covering steel production, trade and use, as well as key steelmaking raw materials.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/2026-steel-statistical-yearbook-published/\">2026 Steel Statistical Yearbook published</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 30,
-      "seriousnessScore": 60
-    },
-    {
       "title": "Blog: Reflections on International Process Safety Day 2026",
       "source": "World Steel Association",
       "date": "Wed, 02 Dec 2026 04:59:56 +0000",
@@ -189,17 +211,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 55
-    },
-    {
-      "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
-      "source": "World Steel Association",
-      "date": "Wed, 25 Nov 2026 07:14:18 +0000",
-      "url": "https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/",
-      "summary": "<p>The Regional Championship of steelChallenge-21 took place online for 24 hours on 17 November 2026, with 1,698 registered participants worldwide — 620 university students, 748 industry professionals, and 330 high school students. Find out who the finalists are via this link.</p>\n<p>The post <a href=\"https://worldsteel.org/media/press-releases/2026/worldsteel-announces-steelchallenge-21-world-championship-finaliststs/\">worldsteel announces steelChallenge-21 World Championship Finalists</a> appeared first on <a href=\"https://worldsteel.org\">worldsteel.org</a>.</p>",
-      "category": "industry",
-      "country": "be",
-      "relevanceScore": 10,
-      "seriousnessScore": 46
     }
   ]
 }
