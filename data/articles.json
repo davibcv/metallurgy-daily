@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:37:34.053336+00:00",
+  "updatedAt": "2026-12-22T22:48:20.265201+00:00",
   "research": [
     {
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -48,6 +48,28 @@
   ],
   "industry": [
     {
+      "title": "Japan’s Jan-March steel output forecast to rise despite sluggish demand",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 22 Dec 2026 14:52:06 +0000",
+      "url": "https://www.mining.com/web/japans-jan-march-steel-output-forecast-to-rise-despite-sluggish-demand/",
+      "summary": "Demand for steel products is forecast to drop 0.7% year-on-year amid weakness in the construction sector.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 10,
+      "seriousnessScore": 60
+    },
+    {
+      "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 15:09:20 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/",
+      "summary": "Iron ore stocks at major ports in China are likely to rise more by the year-end, piling pressure on prices, analysts told Reuters.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 65
+    },
+    {
       "title": "November 2026 crude steel production",
       "source": "World Steel Association",
       "date": "Tue, 22 Dec 2026 08:27:35 +0000",
@@ -68,28 +90,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 70
-    },
-    {
-      "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
-      "source": "Mining.com — Iron Ore",
-      "date": "Mon, 21 Dec 2026 15:09:20 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/",
-      "summary": "Iron ore stocks at major ports in China are likely to rise more by the year-end, piling pressure on prices, analysts told Reuters.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 65
-    },
-    {
-      "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
-      "source": "Mining.com — Iron Ore",
-      "date": "Mon, 21 Dec 2026 14:38:33 +0000",
-      "url": "https://www.mining.com/web/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031/",
-      "summary": "Iron ore prices are expected to fall from $79 a metric ton in 2026 to $71 over the next five years, according to the report.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 76
     },
     {
       "title": "greentec steel: On the Path to a New Era",
@@ -158,6 +158,28 @@
       "seriousnessScore": 54
     },
     {
+      "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 14:38:33 +0000",
+      "url": "https://www.mining.com/web/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031/",
+      "summary": "Iron ore prices are expected to fall from $79 a metric ton in 2026 to $71 over the next five years, according to the report.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 76
+    },
+    {
+      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "source": "Mining.com — Iron Ore",
+      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "url": "https://www.mining.com/web/canada-slaps-tariff-on-some-imports-containing-russian-steel-aluminum/",
+      "summary": "The tariff is based on where the materials were smelted and cast, rather than where the final good is exported from.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 10,
+      "seriousnessScore": 71
+    },
+    {
       "title": "Sustainability Indicators Report 2026",
       "source": "World Steel Association",
       "date": "Wed, 09 Dec 2026 08:53:26 +0000",
@@ -177,28 +199,6 @@
       "category": "industry",
       "country": "be",
       "relevanceScore": 30,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "source": "Mining.com — Iron Ore",
-      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
-      "url": "https://www.mining.com/web/canada-slaps-tariff-on-some-imports-containing-russian-steel-aluminum/",
-      "summary": "The tariff is based on where the materials were smelted and cast, rather than where the final good is exported from.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 10,
-      "seriousnessScore": 71
-    },
-    {
-      "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
-      "source": "Mining.com — Iron Ore",
-      "date": "Fri, 18 Dec 2026 16:26:19 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/",
-      "summary": "Hopes of restocking by Chinese steelmakers for Lunar New Year operations in February prevented a deeper price slump.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 15,
       "seriousnessScore": 60
     },
     {
