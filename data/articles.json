@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:28:37.440457+00:00",
+  "updatedAt": "2026-12-22T00:09:00.964991+00:00",
   "research": [
     {
       "title": "Study opens a route toward more sustainable ammonia production",
@@ -37,6 +37,28 @@
   ],
   "industry": [
     {
+      "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 15:09:20 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/",
+      "summary": "Iron ore stocks at major ports in China are likely to rise more by the year-end, piling pressure on prices, analysts told Reuters.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 65
+    },
+    {
+      "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 14:38:33 +0000",
+      "url": "https://www.mining.com/web/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031/",
+      "summary": "Iron ore prices are expected to fall from $79 a metric ton in 2026 to $71 over the next five years, according to the report.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 76
+    },
+    {
       "title": "worldsteel releases indirect trade in steel data 2015 – 2025",
       "source": "World Steel Association",
       "date": "Mon, 21 Dec 2026 07:53:20 +0000",
@@ -57,39 +79,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 50
-    },
-    {
-      "title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
-      "source": "EU Commission — Economy & Finance",
-      "date": "Sun, 20 Dec 2026 09:51:15 GMT",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
-      "summary": "European Commission Statement Brussels, 20 Dec 2026 Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step.\nThe acts of terrorism committed by those convicted were abhor...",
-      "category": "industry",
-      "country": "eu",
-      "relevanceScore": 7,
-      "seriousnessScore": 50
-    },
-    {
-      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "source": "Mining.com — Iron Ore",
-      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
-      "url": "https://www.mining.com/web/canada-slaps-tariff-on-some-imports-containing-russian-steel-aluminum/",
-      "summary": "The tariff is based on where the materials were smelted and cast, rather than where the final good is exported from.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 10,
-      "seriousnessScore": 71
-    },
-    {
-      "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
-      "source": "Mining.com — Iron Ore",
-      "date": "Fri, 18 Dec 2026 16:26:19 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/",
-      "summary": "Hopes of restocking by Chinese steelmakers for Lunar New Year operations in February prevented a deeper price slump.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 15,
-      "seriousnessScore": 60
     },
     {
       "title": "greentec steel: On the Path to a New Era",
@@ -158,6 +147,28 @@
       "seriousnessScore": 54
     },
     {
+      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "source": "Mining.com — Iron Ore",
+      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "url": "https://www.mining.com/web/canada-slaps-tariff-on-some-imports-containing-russian-steel-aluminum/",
+      "summary": "The tariff is based on where the materials were smelted and cast, rather than where the final good is exported from.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 10,
+      "seriousnessScore": 71
+    },
+    {
+      "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
+      "source": "Mining.com — Iron Ore",
+      "date": "Fri, 18 Dec 2026 16:26:19 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/",
+      "summary": "Hopes of restocking by Chinese steelmakers for Lunar New Year operations in February prevented a deeper price slump.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 15,
+      "seriousnessScore": 60
+    },
+    {
       "title": "2026 Steel Statistical Yearbook published",
       "source": "World Steel Association",
       "date": "Thu, 03 Dec 2026 07:53:48 +0000",
@@ -178,28 +189,6 @@
       "country": "be",
       "relevanceScore": 10,
       "seriousnessScore": 55
-    },
-    {
-      "title": "Thailand approves 50% export duty on some scrap metal",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 17 Dec 2026 15:14:47 +0000",
-      "url": "https://www.mining.com/web/thailand-approves-50-export-duty-on-some-scrap-metal/",
-      "summary": "The duty will be in effect for a period of one year from when it is formally announced, aiming to support local industries.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
-    },
-    {
-      "title": "Fabricated Glencore emails were not act of fraud, iron ore executive says",
-      "source": "Mining.com — Iron Ore",
-      "date": "Thu, 17 Dec 2026 00:07:35 +0000",
-      "url": "https://www.mining.com/web/fabricated-glencore-emails-were-not-act-of-fraud-iron-ore-executive-says/",
-      "summary": "Sapphire Minmetals Chairman said the emails - which he admitted instructing to be created - had the blessing of LAM Trade Finance Group II.",
-      "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 60
     },
     {
       "title": "worldsteel announces steelChallenge-21 World Championship Finalists",
