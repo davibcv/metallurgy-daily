@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:48:20.265201+00:00",
+  "updatedAt": "2026-12-23T05:02:26.271936+00:00",
   "research": [
     {
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -47,6 +47,17 @@
     }
   ],
   "industry": [
+    {
+      "title": "[Triple Core, Opening the Future with Resources] ③ From Iron Ore to Lithium and Natural Gas, Expanding the Path to Resource Security",
+      "source": "POSCO",
+      "date": "Wed, 23 Dec 2026 11:01:00 +0000",
+      "url": "https://newsroom.posco.com/en/triple-core-opening-the-future-with-resources-%e2%91%a2-from-iron-ore-to-lithium-and-natural-gas-expanding-the-path-to-resource-security/",
+      "summary": "Since its early years, POSCO group has pursued overseas resource development to secure raw materials for steelmaking. Today, it is expanding beyond iron ore",
+      "category": "industry",
+      "country": "kr",
+      "relevanceScore": 25,
+      "seriousnessScore": 55
+    },
     {
       "title": "Japan’s Jan-March steel output forecast to rise despite sluggish demand",
       "source": "Mining.com — Iron Ore",
