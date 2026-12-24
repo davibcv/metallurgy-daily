@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:24:12.693880+00:00",
+  "updatedAt": "2026-12-24T22:33:38.072539+00:00",
   "research": [
     {
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -48,14 +48,14 @@
   ],
   "industry": [
     {
-      "title": "[Triple Core, Opening the Future with Resources] ③ From Iron Ore to Lithium and Natural Gas, Expanding the Path to Resource Security",
-      "source": "POSCO",
-      "date": "Wed, 23 Dec 2026 11:01:00 +0000",
-      "url": "https://newsroom.posco.com/en/triple-core-opening-the-future-with-resources-%e2%91%a2-from-iron-ore-to-lithium-and-natural-gas-expanding-the-path-to-resource-security/",
-      "summary": "Since its early years, POSCO group has pursued overseas resource development to secure raw materials for steelmaking. Today, it is expanding beyond iron ore",
+      "title": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 24 Dec 2026 14:25:07 +0000",
+      "url": "https://www.mining.com/web/fortescue-ends-china-talks-flags-stockpile-build-as-h1-sales-trail-shipments/",
+      "summary": "Australia is the world's biggest iron ore supplier, and its major miners have all faced pressure in dealings with CMRG.",
       "category": "industry",
-      "country": "kr",
-      "relevanceScore": 25,
+      "country": "ca",
+      "relevanceScore": 5,
       "seriousnessScore": 55
     },
     {
@@ -70,15 +70,15 @@
       "seriousnessScore": 60
     },
     {
-      "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
-      "source": "Mining.com — Iron Ore",
-      "date": "Mon, 21 Dec 2026 15:09:20 +0000",
-      "url": "https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/",
-      "summary": "Iron ore stocks at major ports in China are likely to rise more by the year-end, piling pressure on prices, analysts told Reuters.",
+      "title": "[Triple Core, Opening the Future with Resources] ③ From Iron Ore to Lithium and Natural Gas, Expanding the Path to Resource Security",
+      "source": "POSCO",
+      "date": "Wed, 23 Dec 2026 11:01:00 +0000",
+      "url": "https://newsroom.posco.com/en/triple-core-opening-the-future-with-resources-%e2%91%a2-from-iron-ore-to-lithium-and-natural-gas-expanding-the-path-to-resource-security/",
+      "summary": "Since its early years, POSCO group has pursued overseas resource development to secure raw materials for steelmaking. Today, it is expanding beyond iron ore",
       "category": "industry",
-      "country": "ca",
-      "relevanceScore": 5,
-      "seriousnessScore": 65
+      "country": "kr",
+      "relevanceScore": 25,
+      "seriousnessScore": 55
     },
     {
       "title": "November 2026 crude steel production",
@@ -145,6 +145,17 @@
       "country": "br",
       "relevanceScore": 10,
       "seriousnessScore": 54
+    },
+    {
+      "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 15:09:20 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/",
+      "summary": "Iron ore stocks at major ports in China are likely to rise more by the year-end, piling pressure on prices, analysts told Reuters.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 65
     },
     {
       "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
