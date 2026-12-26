@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:54:25.303503+00:00",
+  "updatedAt": "2026-12-26T12:34:38.793378+00:00",
   "research": [
     {
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -47,6 +47,28 @@
     }
   ],
   "industry": [
+    {
+      "title": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments",
+      "source": "Mining.com — Iron Ore",
+      "date": "Thu, 24 Dec 2026 14:25:07 +0000",
+      "url": "https://www.mining.com/web/fortescue-ends-china-talks-flags-stockpile-build-as-h1-sales-trail-shipments/",
+      "summary": "Australia is the world's biggest iron ore supplier, and its major miners have all faced pressure in dealings with CMRG.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 55
+    },
+    {
+      "title": "Japan’s Jan-March steel output forecast to rise despite sluggish demand",
+      "source": "Mining.com — Iron Ore",
+      "date": "Tue, 22 Dec 2026 14:52:06 +0000",
+      "url": "https://www.mining.com/web/japans-jan-march-steel-output-forecast-to-rise-despite-sluggish-demand/",
+      "summary": "Demand for steel products is forecast to drop 0.7% year-on-year amid weakness in the construction sector.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 10,
+      "seriousnessScore": 60
+    },
     {
       "title": "[Triple Core, Opening the Future with Resources] ③ From Iron Ore to Lithium and Natural Gas, Expanding the Path to Resource Security",
       "source": "POSCO",
@@ -123,6 +145,28 @@
       "country": "br",
       "relevanceScore": 10,
       "seriousnessScore": 54
+    },
+    {
+      "title": "Iron ore price hits over 4-year low on concerns over swelling stocks",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 15:09:20 +0000",
+      "url": "https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/",
+      "summary": "Iron ore stocks at major ports in China are likely to rise more by the year-end, piling pressure on prices, analysts told Reuters.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 65
+    },
+    {
+      "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+      "source": "Mining.com — Iron Ore",
+      "date": "Mon, 21 Dec 2026 14:38:33 +0000",
+      "url": "https://www.mining.com/web/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031/",
+      "summary": "Iron ore prices are expected to fall from $79 a metric ton in 2026 to $71 over the next five years, according to the report.",
+      "category": "industry",
+      "country": "ca",
+      "relevanceScore": 5,
+      "seriousnessScore": 76
     },
     {
       "title": "Sustainability Indicators Report 2026",
